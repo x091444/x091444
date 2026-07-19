@@ -4,8 +4,6 @@ I'm binson, System Engineer
 
 🎯 and also Cloud and Devops explorer 
 
-🐧 Linux Enthusiast
-
 🚀 Currently learning Kubernetes & Terraform
 
 ---
