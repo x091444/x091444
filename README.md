@@ -11,7 +11,7 @@ I'm binson, System Engineer
 # Tech stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,linux,redhat,ubuntu,docker,kubernetes,terraform,ansible,jenkins,git,github,python,bash,nginx,mysql" />
+<img src="https://skillicons.dev/icons?i=aws,linux,redhat,ubuntu,docker,kubernetes,terraform,ansible,maven,jenkins,git,github,python,bash,nginx,mysql" />
 </p>
 
 ---
